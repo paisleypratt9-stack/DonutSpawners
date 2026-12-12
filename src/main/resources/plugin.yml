@@ -1,0 +1,24 @@
+name: DonutSpawners
+main: com.zaylon.donut.spawners.DonutSpawners
+version: ${version}
+author: Zaylon
+api-version: '1.21.5'
+softdepend: [DonutEconomy, Vault]
+description: Loot-storage spawners, admin panel and spawner wipe
+commands:
+  givespawner:
+    description: Give spawners
+    usage: /givespawner <player> <type> [amount]
+    permission: spawners.admin
+  spawneradmin:
+    description: Spawner admin panel
+    aliases: [sa]
+    usage: /spawneradmin [page]
+    permission: spawners.admin
+  spawnerwipe:
+    description: Wipe spawner items
+    usage: /spawnerwipe <players|containers|placed>
+    permission: spawners.admin
+permissions:
+  spawners.admin:
+    default: op
